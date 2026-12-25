@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_warehouse_3d_map" model="ir.actions.client">
+        <field name="name">3D Warehouse Map</field>
+        <field name="tag">warehouse_3d_map</field>
+    </record>
+
+    <record id="action_warehouse_3d_designer" model="ir.actions.client">
+        <field name="name">Warehouse Layout Setup</field>
+        <field name="tag">warehouse_3d_designer</field>
+    </record>
+
+    <record id="view_warehouse_3d_rack_list" model="ir.ui.view">
+        <field name="name">warehouse.3d.rack.list</field>
+        <field name="model">warehouse.3d.rack</field>
+        <field name="arch" type="xml">
+            <list decoration-warning="not cells_in_sync">
+                <header>
+                    <button name="action_sync_cells" type="object" string="Generate Cells"/>
+                </header>
+                <field name="name"/>
+                <field name="warehouse_id"/>
+                <field name="pos_x"/>
+                <field name="pos_y"/>
+                <field name="rotation"/>
+                <field name="bays"/>
+                <field name="levels"/>
+                <field name="cell_count" string="Cells"/>
+                <field name="cells_in_sync" column_invisible="1"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_warehouse_3d_rack_form" model="ir.ui.view">
+        <field name="name">warehouse.3d.rack.form</field>
+        <field name="model">warehouse.3d.rack</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_sync_cells" type="object" string="Generate Cells"
+                            class="btn-primary" invisible="cells_in_sync"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_cells" type="object" class="oe_stat_button" icon="fa-cubes">
+                            <field name="cell_count" widget="statinfo" string="Cells"/>
+                        </button>
+                    </div>
+                    <field name="cells_in_sync" invisible="1"/>
+                    <div class="alert alert-warning" role="alert" invisible="cells_in_sync or not id">
+                        The cells do not match the size of the rack. Click "Generate Cells" to create the missing
+                        ones; empty cells outside the rack will be archived.
+                    </div>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. A01"/></h1>
+                    </div>
+                    <group>
+                        <group string="Position">
+                            <field name="warehouse_id" options="{'no_create': True}"/>
+                            <field name="location_id"/>
+                            <field name="pos_x"/>
+                            <field name="pos_y"/>
+                            <field name="rotation"/>
+                        </group>
+                        <group string="Size">
+                            <field name="bays"/>
+                            <field name="levels"/>
+                            <field name="cell_width"/>
+                            <field name="cell_depth"/>
+                            <field name="cell_height"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_warehouse_3d_rack_search" model="ir.ui.view">
+        <field name="name">warehouse.3d.rack.search</field>
+        <field name="model">warehouse.3d.rack</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="warehouse_id"/>
+                <group>
+                    <filter name="group_warehouse" string="Warehouse" context="{'group_by': 'warehouse_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_warehouse_3d_rack" model="ir.actions.act_window">
+        <field name="name">3D Racks</field>
+        <field name="res_model">warehouse.3d.rack</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="view_warehouse_3d_zone_list" model="ir.ui.view">
+        <field name="name">warehouse.3d.zone.list</field>
+        <field name="model">warehouse.3d.zone</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="code"/>
+                <field name="name"/>
+                <field name="warehouse_id" options="{'no_create': True}"/>
+                <field name="zone_type"/>
+                <field name="pos_x"/>
+                <field name="pos_y"/>
+                <field name="width"/>
+                <field name="depth"/>
+                <field name="company_id" column_invisible="1"/>
+                <field name="location_id" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_warehouse_3d_zone" model="ir.actions.act_window">
+        <field name="name">3D Zones</field>
+        <field name="res_model">warehouse.3d.zone</field>
+        <field name="view_mode">list</field>
+    </record>
+</odoo>

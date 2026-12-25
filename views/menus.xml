@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_warehouse_3d_map" name="3D Map" parent="stock.menu_stock_root"
+              action="action_warehouse_3d_map" sequence="3" groups="stock.group_stock_user"/>
+    <menuitem id="menu_warehouse_3d_config" name="3D Map" parent="stock.menu_stock_config_settings"
+              sequence="2" groups="stock.group_stock_manager"/>
+    <menuitem id="menu_warehouse_3d_designer" name="Layout Setup" parent="menu_warehouse_3d_config"
+              action="action_warehouse_3d_designer" sequence="1"/>
+    <menuitem id="menu_warehouse_3d_rack" name="Racks" parent="menu_warehouse_3d_config"
+              action="action_warehouse_3d_rack" sequence="2"/>
+    <menuitem id="menu_warehouse_3d_zone" name="Zones" parent="menu_warehouse_3d_config"
+              action="action_warehouse_3d_zone" sequence="3"/>
+</odoo>

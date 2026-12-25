@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="stock_warehouse_3d.WarehouseCanvas">
+        <div class="o_wh3d_canvas position-relative w-100 h-100 overflow-hidden">
+            <div t-ref="container" class="position-absolute top-0 start-0 w-100 h-100"/>
+            <div t-ref="tooltip" class="o_wh3d_tooltip d-none"/>
+            <div t-if="state.failed" class="position-absolute top-50 start-50 translate-middle text-center text-muted">
+                3D display is not available in this browser (WebGL is disabled).
+            </div>
+        </div>
+    </t>
+
+    <t t-name="stock_warehouse_3d.StockLine">
+        <button type="button" class="o_wh3d_line" t-on-click="() => this.locate(line.place_id)">
+            <span t-attf-class="o_wh3d_dot o_wh3d_bg_{{line.status}}"/>
+            <span class="flex-grow-1 min-w-0">
+                <t t-if="line.status === 'empty'">
+                    <span class="d-block fw-bold" t-esc="line.place_name"/>
+                    <span class="d-block small text-muted">Empty cell</span>
+                </t>
+                <t t-else="">
+                    <span class="d-block fw-bold" t-esc="line.product"/>
+                    <span class="d-block small text-muted" t-esc="lineDetails(line)"/>
+                </t>
+            </span>
+            <span t-if="line.days !== undefined and line.days !== false"
+                  t-attf-class="o_wh3d_badge o_wh3d_badge_{{line.status}}" t-esc="daysLabel(line)"/>
+        </button>
+    </t>
+
+    <t t-name="stock_warehouse_3d.WarehouseMap">
+        <div class="o_wh3d o_action d-flex flex-column h-100">
+            <div class="o_wh3d_header">
+                <div class="o_wh3d_logo"><i class="fa fa-cubes"/></div>
+                <h1 class="h3 m-0 me-auto">3D Warehouse Map</h1>
+                <select t-if="state.data.warehouses.length > 1" class="form-select w-auto" aria-label="Warehouse"
+                        t-on-change="onWarehouseChange">
+                    <option t-foreach="state.data.warehouses" t-as="warehouse" t-key="warehouse.id"
+                            t-att-value="warehouse.id" t-att-selected="warehouse.id === state.data.warehouse_id"
+                            t-esc="warehouse.name"/>
+                </select>
+                <button type="button" class="o_wh3d_btn" title="Refresh" aria-label="Refresh"
+                        t-on-click="() => this.refresh()"><i class="fa fa-refresh"/></button>
+                <button t-if="state.data.can_edit and state.data.warehouse_id" type="button"
+                        class="o_wh3d_btn o_wh3d_btn_outline" t-on-click="openDesigner">
+                    <i class="fa fa-pencil-square-o me-2"/>Layout Setup
+                </button>
+            </div>
+
+            <div t-if="isEmpty" class="o_wh3d_card m-auto p-5 text-center">
+                <i class="fa fa-cubes fa-3x text-muted mb-3"/>
+                <h2 class="h4">This warehouse has no layout yet</h2>
+                <t t-if="state.data.can_edit and state.data.warehouse_id">
+                    <p class="text-muted">Draw the zones and racks to see your stock in 3D.</p>
+                    <button type="button" class="o_wh3d_btn o_wh3d_btn_primary" t-on-click="openDesigner">Layout Setup</button>
+                </t>
+                <p t-else="" class="text-muted">Ask an inventory administrator to set it up.</p>
+            </div>
+
+            <div t-else="" class="o_wh3d_body">
+                <div class="o_wh3d_card o_wh3d_main">
+                    <div class="o_wh3d_toolbar">
+                        <div class="o_wh3d_tabs">
+                            <button t-foreach="views" t-as="view" t-key="view.id" type="button"
+                                    t-att-class="{active: state.view === view.id}"
+                                    t-on-click="() => this.setView(view.id)" t-esc="view.label"/>
+                        </div>
+                        <div class="d-flex flex-wrap gap-2">
+                            <button type="button" class="o_wh3d_btn" title="Rotate left" aria-label="Rotate left"
+                                    t-on-click="() => this.scene?.rotate(-30, 0)"><i class="fa fa-rotate-left"/></button>
+                            <button type="button" class="o_wh3d_btn" title="Rotate right" aria-label="Rotate right"
+                                    t-on-click="() => this.scene?.rotate(30, 0)"><i class="fa fa-rotate-right"/></button>
+                            <button type="button" class="o_wh3d_btn" title="Look from higher" aria-label="Look from higher"
+                                    t-on-click="() => this.scene?.rotate(0, -12)"><i class="fa fa-chevron-up"/></button>
+                            <button type="button" class="o_wh3d_btn" title="Look from lower" aria-label="Look from lower"
+                                    t-on-click="() => this.scene?.rotate(0, 12)"><i class="fa fa-chevron-down"/></button>
+                            <button type="button" class="o_wh3d_btn" title="Zoom out" aria-label="Zoom out"
+                                    t-on-click="() => this.scene?.zoom(1.25)"><i class="fa fa-minus"/></button>
+                            <button type="button" class="o_wh3d_btn" title="Zoom in" aria-label="Zoom in"
+                                    t-on-click="() => this.scene?.zoom(0.8)"><i class="fa fa-plus"/></button>
+                            <button type="button" class="o_wh3d_btn" t-on-click="() => this.setView('3d')">
+                                <i class="fa fa-expand me-2"/>Overview
+                            </button>
+                        </div>
+                    </div>
+                    <div class="o_wh3d_viewport">
+                        <WarehouseCanvas data="state.data" statusLabels="statusLabels"
+                                         onReady.bind="onReady" onPick.bind="onPick"/>
+                        <button t-if="isDimmed" type="button" class="o_wh3d_hint o_wh3d_hint_btn" t-on-click="resetFocus">
+                            <i class="fa fa-times me-2"/>Clear highlight
+                        </button>
+                        <div t-else="" class="o_wh3d_hint">Drag to rotate · click a cell for details</div>
+                        <div class="o_wh3d_legend">
+                            <span t-foreach="Object.keys(statusLabels)" t-as="status" t-key="status">
+                                <span t-attf-class="o_wh3d_dot o_wh3d_bg_{{status}}"/>
+                                <t t-esc="statusLabels[status]"/>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="o_wh3d_side" t-ref="side">
+                    <div class="o_wh3d_card p-3">
+                        <h2 class="h5">Where is my product?</h2>
+                        <div class="o_wh3d_search">
+                            <i class="fa fa-search"/>
+                            <input type="search" class="form-control" placeholder="Name, SKU, lot number or cell code..."
+                                   aria-label="Search stock" t-att-value="state.term" t-on-input="onSearchInput"/>
+                        </div>
+                        <div t-if="state.results === null and state.data.suggestions.length" class="d-flex flex-wrap align-items-center gap-2 mt-2">
+                            <span class="small text-muted">Try:</span>
+                            <button t-foreach="state.data.suggestions" t-as="suggestion" t-key="suggestion_index"
+                                    type="button" class="o_wh3d_chip text-truncate" t-esc="suggestion"
+                                    t-on-click="() => this.searchFor(suggestion)"/>
+                        </div>
+                        <div t-if="state.results" class="o_wh3d_lines mt-3">
+                            <p t-if="!state.results.length" class="text-muted m-0">Nothing found in this warehouse's map.</p>
+                            <t t-foreach="state.results" t-as="line" t-key="line.key"
+                               t-call="stock_warehouse_3d.StockLine"/>
+                        </div>
+                    </div>
+
+                    <div t-if="state.place" class="o_wh3d_card o_wh3d_place p-3">
+                        <div class="d-flex align-items-start">
+                            <div class="me-auto min-w-0">
+                                <h2 class="h5 m-0" t-esc="state.place.name"/>
+                                <div class="small text-muted" t-esc="state.place.complete_name"/>
+                            </div>
+                            <button type="button" class="btn-close" aria-label="Close" t-on-click="closePlace"/>
+                        </div>
+                        <p t-if="!state.place.lines.length" class="text-muted mt-3 mb-0">This location is empty.</p>
+                        <div t-foreach="state.place.lines" t-as="line" t-key="line.key" class="o_wh3d_content">
+                            <div class="d-flex gap-2">
+                                <span class="fw-bold me-auto" t-esc="line.product"/>
+                                <span class="text-nowrap fw-bold"><t t-esc="quantity(line.quantity)"/> <t t-esc="line.uom"/></span>
+                            </div>
+                            <div class="d-flex gap-2 small text-muted">
+                                <span class="me-auto">
+                                    <t t-if="line.sku"><t t-esc="line.sku"/></t>
+                                    <t t-if="line.sku and line.lot"> · </t>
+                                    <t t-esc="line.lot"/>
+                                </span>
+                                <span t-if="line.reserved > 0">Reserved: <t t-esc="quantity(line.reserved)"/></span>
+                            </div>
+                            <span t-if="line.days !== false" t-attf-class="o_wh3d_badge o_wh3d_badge_{{line.status}}"
+                                  t-esc="daysLabel(line)"/>
+                        </div>
+                        <button type="button" class="o_wh3d_btn w-100 mt-3" t-on-click="() => this.openStock(state.place)">
+                            View stock details
+                        </button>
+                    </div>
+
+                    <div t-if="state.data.unplaced" class="o_wh3d_card p-3 small">
+                        <i class="fa fa-info-circle me-2 text-info"/><t t-esc="unplacedText"/>
+                    </div>
+
+                    <div class="o_wh3d_card p-3">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <i class="fa fa-exclamation-triangle text-danger"/>
+                            <h2 class="h5 m-0 me-auto">Expiration Warnings</h2>
+                            <button type="button" class="o_wh3d_chip o_wh3d_chip_primary"
+                                    t-att-class="{active: state.highlightAlerts}" t-att-disabled="!state.data.alerts.length"
+                                    t-on-click="toggleAlertHighlight">Highlight on map</button>
+                        </div>
+                        <div class="o_wh3d_tabs w-100 mb-2">
+                            <button t-foreach="alertTabs" t-as="tab" t-key="tab.id" type="button" class="flex-grow-1"
+                                    t-att-class="{active: state.alertTab === tab.id}"
+                                    t-on-click="() => this.setAlertTab(tab.id)" t-esc="tab.label"/>
+                        </div>
+                        <p class="small text-muted" t-esc="thresholdText"/>
+                        <div class="o_wh3d_lines">
+                            <p t-if="!visibleAlerts.length" class="text-muted m-0">No lot to report.</p>
+                            <t t-foreach="visibleAlerts" t-as="line" t-key="line.key"
+                               t-call="stock_warehouse_3d.StockLine"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_location_form_3d" model="ir.ui.view">
+        <field name="name">stock.location.form.3d</field>
+        <field name="model">stock.location</field>
+        <field name="inherit_id" ref="stock.view_location_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='additional_info']" position="after">
+                <group string="3D Map" name="map_3d" invisible="usage != 'internal'">
+                    <field name="rack_3d_id" options="{'no_create': True}"/>
+                    <field name="level_3d" invisible="not rack_3d_id"/>
+                    <field name="bay_3d" invisible="not rack_3d_id"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_warehouse_form_3d" model="ir.ui.view">
+        <field name="name">stock.warehouse.form.3d</field>
+        <field name="model">stock.warehouse</field>
+        <field name="inherit_id" ref="stock.view_warehouse"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <group string="3D Map" name="map_3d">
+                    <group>
+                        <field name="expiry_critical_days"/>
+                        <field name="expiry_soon_days"/>
+                        <field name="cell_code_format"/>
+                    </group>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

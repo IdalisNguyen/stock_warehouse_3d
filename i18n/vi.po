@@ -1,0 +1,1255 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* stock_warehouse_3d
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 02:42+0000\n"
+"PO-Revision-Date: 2026-12-25 02:42+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "%(levels)s levels × %(bays)s bays"
+msgstr "%(levels)s tầng × %(bays)s ô"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "%(type)s · %(count)s racks"
+msgstr "%(type)s · %(count)s kệ"
+
+#. module: stock_warehouse_3d
+#. odoo-python
+#: code:addons/stock_warehouse_3d/models/stock_location.py:0
+msgid "%s and its 3D rack must belong to the same warehouse."
+msgstr "%s và kệ 3D của nó phải thuộc cùng một kho."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "%s days left"
+msgstr "Còn %s ngày"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "%s days overdue"
+msgstr "Quá hạn %s ngày"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "%s is partly outside the floor."
+msgstr "%s nằm một phần ngoài mặt bằng."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "%s stock lines are not in any cell of the map."
+msgstr "%s dòng tồn kho chưa nằm trong ô nào trên sơ đồ."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "1 day left"
+msgstr "Còn 1 ngày"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "1 day overdue"
+msgstr "Quá hạn 1 ngày"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_rack__rotation__180
+msgid "180°"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_rack__rotation__270
+msgid "270°"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "2D Floor Plan"
+msgstr "Mặt bằng 2D"
+
+#. module: stock_warehouse_3d
+#: model:ir.ui.menu,name:stock_warehouse_3d.menu_warehouse_3d_config
+#: model:ir.ui.menu,name:stock_warehouse_3d.menu_warehouse_3d_map
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_location_form_3d
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_form_3d
+msgid "3D Map"
+msgstr "Sơ đồ 3D"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "3D Preview"
+msgstr "Xem trước 3D"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_location__rack_3d_id
+msgid "3D Rack"
+msgstr "Kệ 3D"
+
+#. module: stock_warehouse_3d
+#: model:ir.actions.act_window,name:stock_warehouse_3d.action_warehouse_3d_rack
+msgid "3D Racks"
+msgstr "Kệ 3D"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "3D View"
+msgstr "Góc 3D"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+#: model:ir.actions.client,name:stock_warehouse_3d.action_warehouse_3d_map
+msgid "3D Warehouse Map"
+msgstr "Sơ đồ kho 3D"
+
+#. module: stock_warehouse_3d
+#: model:ir.model,name:stock_warehouse_3d.model_warehouse_3d_rack
+msgid "3D Warehouse Rack"
+msgstr "Kệ kho 3D"
+
+#. module: stock_warehouse_3d
+#: model:ir.model,name:stock_warehouse_3d.model_warehouse_3d_zone
+msgid "3D Warehouse Zone"
+msgstr "Khu kho 3D"
+
+#. module: stock_warehouse_3d
+#: model:ir.actions.act_window,name:stock_warehouse_3d.action_warehouse_3d_zone
+msgid "3D Zones"
+msgstr "Khu 3D"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "3D display is not available in this browser (WebGL is disabled)."
+msgstr "Trình duyệt này không hiển thị được 3D (WebGL đang tắt)."
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_rack__rotation__90
+msgid "90°"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "A rack has no code."
+msgstr "Có kệ chưa đặt mã."
+
+#. module: stock_warehouse_3d
+#: model:ir.model.constraint,message:stock_warehouse_3d.constraint_warehouse_3d_rack_dimensions_range
+msgid ""
+"A rack needs 1 to 200 bays, 1 to 50 levels and positive cell dimensions."
+msgstr ""
+"Kệ cần từ 1 đến 200 ô mỗi tầng, 1 đến 50 tầng và kích thước ô lớn hơn 0."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "A zone has no name."
+msgstr "Có khu chưa đặt tên."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Add Door"
+msgstr "Thêm cửa"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Add Rack"
+msgstr "Thêm kệ"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Add Zone"
+msgstr "Thêm khu"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "All (%s)"
+msgstr "Tất cả (%s)"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.constraint,message:stock_warehouse_3d.constraint_stock_location_rack_3d_position_uniq
+msgid "Another location already uses this level and bay of the rack."
+msgstr "Đã có vị trí khác dùng tầng và ô này của kệ."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Ask an inventory administrator to set it up."
+msgstr "Hãy nhờ quản trị viên kho thiết lập sơ đồ."
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_rack__pos_y
+msgid "Back edge of the rack footprint, from the back edge of the warehouse."
+msgstr "Khoảng cách từ mép sau của kho đến mép sau của kệ."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__bays
+msgid "Bays"
+msgstr "Số ô mỗi tầng"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_warehouse__cell_code_format
+msgid "Cell Code Format"
+msgstr "Quy tắc mã vị trí"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__cell_count
+msgid "Cell Count"
+msgstr "Số ô"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__cell_depth
+msgid "Cell Depth (m)"
+msgstr "Sâu ô (m)"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__cell_height
+msgid "Cell Height (m)"
+msgstr "Cao ô (m)"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__cell_width
+msgid "Cell Width (m)"
+msgstr "Rộng ô (m)"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Cell code format"
+msgstr "Quy tắc mã vị trí"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Cell depth (m)"
+msgstr "Sâu ô (m)"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Cell height (m)"
+msgstr "Cao ô (m)"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Cell width (m)"
+msgstr "Rộng ô (m)"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__cell_ids
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_form
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_list
+msgid "Cells"
+msgstr "Ô"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__cells_in_sync
+msgid "Cells In Sync"
+msgstr "Ô đã khớp với kệ"
+
+#. module: stock_warehouse_3d
+#. odoo-python
+#: code:addons/stock_warehouse_3d/models/warehouse_3d_rack.py:0
+msgid "Cells of %s"
+msgstr "Các ô của %s"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_stock_warehouse__cell_code_format
+msgid "Changing it renames the generated cells, except those renamed by hand."
+msgstr ""
+"Thay đổi quy tắc sẽ đổi tên các ô tự sinh, trừ các ô đã đặt tên thủ công."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Clear highlight"
+msgstr "Bỏ tô sáng"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Close"
+msgstr "Đóng"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_warehouse__expiry_soon_days
+msgid "Close Expiration (days)"
+msgstr "Sắp hết hạn (ngày)"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__code
+msgid "Code"
+msgstr "Mã"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_zone__zone_type__cold
+msgid "Cold Storage"
+msgstr "Kho mát"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__company_id
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__company_id
+msgid "Company"
+msgstr "Công ty"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__create_uid
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__create_uid
+msgid "Created by"
+msgstr "Tạo bởi"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__create_date
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__create_date
+msgid "Created on"
+msgstr "Tạo lúc"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Delete"
+msgstr "Xóa"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__depth
+msgid "Depth (m)"
+msgstr "Chiều sâu (m)"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_rack__rotation
+msgid "Direction in which the bays are numbered, seen from above."
+msgstr "Hướng đánh số ô khi nhìn từ trên xuống."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Discard changes"
+msgstr "Bỏ thay đổi"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__display_name
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_zone__pos_y
+msgid "Distance from the back edge of the warehouse."
+msgstr "Khoảng cách từ mép sau của kho."
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_zone__pos_x
+msgid "Distance from the left edge of the warehouse."
+msgstr "Khoảng cách từ mép trái của kho."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_zone__zone_type__door
+msgid "Dock Door"
+msgstr "Cửa kho"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Door %s"
+msgstr "Cửa %s"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Drag on the floor to draw, or click for a default size · Esc to cancel"
+msgstr "Kéo trên mặt bằng để vẽ, hoặc bấm để đặt cỡ mặc định · Esc để hủy"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Drag to rotate · click a cell for details"
+msgstr "Kéo để xoay · bấm vào ô để xem chi tiết"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid ""
+"Draw the floor, split it into zones, place the racks and choose the cell "
+"codes"
+msgstr "Vẽ mặt bằng, chia khu, đặt kệ và chọn quy tắc mã vị trí"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Draw the zones and racks to see your stock in 3D."
+msgstr "Vẽ các khu và kệ để xem tồn kho dạng 3D."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid ""
+"Draw your own zones and racks, or start from a sample layout and adapt it."
+msgstr "Tự vẽ khu và kệ, hoặc bắt đầu từ sơ đồ mẫu rồi chỉnh lại."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Drinks & Canned Food"
+msgstr "Đồ uống & đóng hộp"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Dry Goods"
+msgstr "Hàng khô"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Duplicate"
+msgstr "Nhân bản"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Empty"
+msgstr "Trống"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Empty cell"
+msgstr "Ô trống"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Expiration Warnings"
+msgstr "Cảnh báo hạn sử dụng"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Expired"
+msgstr "Đã hết hạn"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Expired (%s)"
+msgstr "Đã hết (%s)"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Expires today"
+msgstr "Hết hạn hôm nay"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Expiring (%s)"
+msgstr "Sắp hết (%s)"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Expiring soon"
+msgstr "Sắp hết hạn"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Expiring very soon"
+msgstr "Rất gần hạn"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Fit to screen"
+msgstr "Vừa màn hình"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_zone__zone_type__floor
+msgid "Floor Area"
+msgstr "Khu thao tác"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_warehouse__floor_depth
+msgid "Floor Depth (m)"
+msgstr "Sâu mặt bằng (m)"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_warehouse__floor_width
+msgid "Floor Width (m)"
+msgstr "Rộng mặt bằng (m)"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Floor and cell codes"
+msgstr "Mặt bằng và mã vị trí"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Floor depth (m)"
+msgstr "Sâu mặt bằng (m)"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Floor width (m)"
+msgstr "Rộng mặt bằng (m)"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "From Above"
+msgstr "Từ trên xuống"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Front"
+msgstr "Mặt trước"
+
+#. module: stock_warehouse_3d
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_form
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_list
+msgid "Generate Cells"
+msgstr "Tạo vị trí ô"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Highlight on map"
+msgstr "Tô sáng trên sơ đồ"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__id
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__id
+msgid "ID"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_zone__location_id
+msgid ""
+"If set, stock stored directly in this location is shown when clicking the "
+"zone."
+msgstr "Nếu chọn, hàng để trực tiếp tại vị trí này sẽ hiện khi bấm vào khu."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "In stock"
+msgstr "Có hàng"
+
+#. module: stock_warehouse_3d
+#: model:ir.model,name:stock_warehouse_3d.model_stock_location
+msgid "Inventory Locations"
+msgstr "Vị trí tồn kho"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Keep editing"
+msgstr "Tiếp tục chỉnh"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__write_uid
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật lần cuối bởi"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__write_date
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật lần cuối lúc"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Layout Check"
+msgstr "Kiểm tra bố trí"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+#: model:ir.ui.menu,name:stock_warehouse_3d.menu_warehouse_3d_designer
+msgid "Layout Setup"
+msgstr "Thiết lập sơ đồ"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Layout saved, %s cell locations are ready."
+msgstr "Đã lưu sơ đồ, %s vị trí ô đã sẵn sàng."
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_rack__pos_x
+msgid "Left edge of the rack footprint, from the left edge of the warehouse."
+msgstr "Khoảng cách từ mép trái của kho đến mép trái của kệ."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Level 2, bay 3:"
+msgstr "Tầng 2, ô 3:"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__levels
+msgid "Levels"
+msgstr "Số tầng"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Look from higher"
+msgstr "Nhìn cao hơn"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Look from lower"
+msgstr "Nhìn thấp hơn"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_stock_warehouse__expiry_critical_days
+msgid ""
+"Lots expiring within this number of days are shown in orange on the 3D map."
+msgstr "Lô hết hạn trong số ngày này hiển thị màu cam đậm trên sơ đồ 3D."
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_stock_warehouse__expiry_soon_days
+msgid ""
+"Lots expiring within this number of days are shown in yellow on the 3D map."
+msgstr "Lô hết hạn trong số ngày này hiển thị màu vàng trên sơ đồ 3D."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__name
+msgid "Name"
+msgstr "Tên"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Name, SKU, lot number or cell code..."
+msgstr "Tên, mã SKU, số lô hoặc mã ô..."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "New zone"
+msgstr "Khu mới"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "No lot to report."
+msgstr "Không có lô nào cần cảnh báo."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid ""
+"No overlapping racks, aisles are wide enough and every rack is inside a "
+"zone."
+msgstr "Không có kệ chồng nhau, lối đi đủ rộng, mọi kệ đều nằm trong khu."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Nothing found in this warehouse's map."
+msgstr "Không tìm thấy trên sơ đồ kho này."
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_rack__bays
+msgid "Number of cells along the rack."
+msgstr "Số ô theo chiều dài kệ."
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_rack__levels
+msgid "Number of shelves, counted from the floor."
+msgstr "Số tầng, đếm từ mặt sàn."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Objects on the floor"
+msgstr "Đối tượng trên mặt bằng"
+
+#. module: stock_warehouse_3d
+#. odoo-python
+#: code:addons/stock_warehouse_3d/models/stock_warehouse.py:0
+msgid "Only inventory administrators can change the layout."
+msgstr "Chỉ quản trị viên kho được thay đổi sơ đồ."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Overview"
+msgstr "Toàn cảnh"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_rack__location_id
+msgid ""
+"Parent location of the cells. Created under the warehouse stock location if "
+"left empty."
+msgstr ""
+"Vị trí cha của các ô. Nếu để trống sẽ được tạo dưới vị trí tồn kho chính của"
+" kho."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Picking - Packing"
+msgstr "Soạn hàng - đóng gói"
+
+#. module: stock_warehouse_3d
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_form
+msgid "Position"
+msgstr "Vị trí"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_stock_location__bay_3d
+msgid "Position along the rack."
+msgstr "Thứ tự ô theo chiều dài kệ."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_zone__zone_type__quarantine
+msgid "Quarantine"
+msgstr "Cách ly"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Rack"
+msgstr "Kệ"
+
+#. module: stock_warehouse_3d
+#. odoo-python
+#: code:addons/stock_warehouse_3d/models/warehouse_3d_rack.py:0
+msgid ""
+"Rack %(rack)s cannot be reduced or deleted, these cells still hold stock: "
+"%(cells)s"
+msgstr ""
+"Không thể thu nhỏ hoặc xóa kệ %(rack)s, các ô sau vẫn còn hàng: %(cells)s"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Rack %s"
+msgstr "Kệ %s"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Rack %s is not entirely inside a zone."
+msgstr "Kệ %s chưa nằm trọn trong khu nào."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Rack %s is partly outside the floor."
+msgstr "Kệ %s nằm một phần ngoài mặt bằng."
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_location__bay_3d
+msgid "Rack Bay"
+msgstr "Ô trên kệ"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__name
+msgid "Rack Code"
+msgstr "Mã kệ"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_location__level_3d
+msgid "Rack Level"
+msgstr "Tầng kệ"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__location_id
+msgid "Rack Location"
+msgstr "Vị trí của kệ"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Rack code"
+msgstr "Mã kệ"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Rack code %s is used twice."
+msgstr "Mã kệ %s bị trùng."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__stock_warehouse__cell_code_format__bay_level
+msgid "Rack-Bay-Level (A01-3-2)"
+msgstr "Kệ-Ô-Tầng (A01-3-2)"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__stock_warehouse__cell_code_format__level_bay
+msgid "Rack-Level-Bay (A01-2-3)"
+msgstr "Kệ-Tầng-Ô (A01-2-3)"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__stock_warehouse__cell_code_format__padded
+msgid "Rack-Level-Bay, two digits (A01-02-03)"
+msgstr "Kệ-Tầng-Ô, hai chữ số (A01-02-03)"
+
+#. module: stock_warehouse_3d
+#: model:ir.ui.menu,name:stock_warehouse_3d.menu_warehouse_3d_rack
+msgid "Racks"
+msgstr "Kệ"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Racks %(a)s and %(b)s overlap."
+msgstr "Kệ %(a)s và %(b)s chồng lên nhau."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Receiving"
+msgstr "Nhận hàng"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Receiving Door"
+msgstr "Cửa nhận hàng"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Refresh"
+msgstr "Làm mới"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Reserved:"
+msgstr "Đã giữ:"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Returns"
+msgstr "Hàng trả về"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Rotate left"
+msgstr "Xoay trái"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Rotate right"
+msgstr "Xoay phải"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__rotation
+msgid "Rotation"
+msgstr "Góc xoay"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Save & Create Cells"
+msgstr "Lưu & tạo vị trí"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Search stock"
+msgstr "Tìm hàng tồn"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid ""
+"Select a zone, rack or door on the plan or in this list to edit it. Drag to "
+"move, it snaps to the grid."
+msgstr ""
+"Chọn một khu, kệ hoặc cửa trên mặt bằng (hoặc trong danh sách) để chỉnh "
+"thông số. Kéo để di chuyển, tự bắt theo lưới."
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__sequence
+msgid "Sequence"
+msgstr "Trình tự"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_stock_location__level_3d
+msgid "Shelf number, counted from the floor."
+msgstr "Số tầng, đếm từ mặt sàn."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Shipping"
+msgstr "Xuất hàng"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Shipping Door"
+msgstr "Cửa xuất hàng"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_zone__code
+msgid "Short code, used as prefix for the racks drawn in the zone."
+msgstr "Mã ngắn, dùng làm tiền tố cho các kệ vẽ trong khu."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Side"
+msgstr "Bên hông"
+
+#. module: stock_warehouse_3d
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_form
+msgid "Size"
+msgstr "Kích thước"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__location_id
+msgid "Stock Location"
+msgstr "Vị trí tồn kho"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Stock location (for goods on the floor)"
+msgstr "Vị trí tồn kho (cho hàng để sàn)"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_zone__zone_type__storage
+msgid "Storage"
+msgstr "Lưu trữ"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid ""
+"Storage Locations is disabled. Enable it in the Inventory settings to be "
+"able to put stock in the cells."
+msgstr ""
+"Tính năng Vị trí lưu kho đang tắt. Hãy bật trong phần Cài đặt của Tồn kho để"
+" có thể xếp hàng vào từng ô."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid ""
+"The aisle between %(a)s and %(b)s is only %(gap)s m wide (minimum %(min)s "
+"m)."
+msgstr "Lối đi giữa %(a)s và %(b)s chỉ rộng %(gap)s m (tối thiểu %(min)s m)."
+
+#. module: stock_warehouse_3d
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_form
+msgid ""
+"The cells do not match the size of the rack. Click \"Generate Cells\" to create the missing\n"
+"                        ones; empty cells outside the rack will be archived."
+msgstr ""
+"Số ô chưa khớp với kích thước kệ. Bấm \"Tạo vị trí ô\" để tạo các ô còn "
+"thiếu; các ô trống nằm ngoài kệ sẽ được lưu trữ."
+
+#. module: stock_warehouse_3d
+#: model:ir.model.constraint,message:stock_warehouse_3d.constraint_stock_warehouse_expiry_days_order
+msgid ""
+"The close expiration threshold must be at least the very close one, and both"
+" must be positive."
+msgstr ""
+"Ngưỡng sắp hết hạn phải lớn hơn hoặc bằng ngưỡng rất gần hạn, và cả hai "
+"không được âm."
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_rack__company_id
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_zone__company_id
+msgid "The company is automatically set from your user preferences."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "The floor is empty"
+msgstr "Mặt bằng đang trống"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.constraint,message:stock_warehouse_3d.constraint_stock_warehouse_floor_size_positive
+msgid "The floor size must be positive."
+msgstr "Kích thước mặt bằng phải lớn hơn 0."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "The layout cannot be saved"
+msgstr "Chưa thể lưu sơ đồ"
+
+#. module: stock_warehouse_3d
+#. odoo-python
+#: code:addons/stock_warehouse_3d/models/warehouse_3d_zone.py:0
+msgid "The location of %s must belong to its warehouse."
+msgstr "Vị trí của %s phải thuộc đúng kho của nó."
+
+#. module: stock_warehouse_3d
+#. odoo-python
+#: code:addons/stock_warehouse_3d/models/warehouse_3d_rack.py:0
+msgid "The location of rack %s must belong to its warehouse."
+msgstr "Vị trí của kệ %s phải thuộc đúng kho của nó."
+
+#. module: stock_warehouse_3d
+#: model:ir.model.constraint,message:stock_warehouse_3d.constraint_warehouse_3d_rack_name_warehouse_uniq
+msgid "The rack code must be unique per warehouse."
+msgstr "Mã kệ không được trùng trong cùng một kho."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "This location is empty."
+msgstr "Vị trí này đang trống."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "This warehouse has no layout yet"
+msgstr "Kho này chưa có sơ đồ"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid ""
+"Thresholds: expiring soon ≤ %(soon)s days, very soon ≤ %(critical)s days. "
+"Click a lot to locate it on the map."
+msgstr ""
+"Ngưỡng: sắp hết hạn ≤ %(soon)s ngày, rất gần ≤ %(critical)s ngày. Bấm một lô"
+" để định vị trên sơ đồ."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Try:"
+msgstr "Thử:"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__zone_type
+msgid "Type"
+msgstr "Loại"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Unsaved layout"
+msgstr "Sơ đồ chưa lưu"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Use the sample layout"
+msgstr "Dùng sơ đồ mẫu"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_warehouse__expiry_critical_days
+msgid "Very Close Expiration (days)"
+msgstr "Rất gần hạn (ngày)"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "View 3D Map"
+msgstr "Xem sơ đồ 3D"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "View stock details"
+msgstr "Xem chi tiết tồn kho"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_zone__zone_type__lane
+msgid "Walkway"
+msgstr "Lối đi"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+#: model:ir.model,name:stock_warehouse_3d.model_stock_warehouse
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__warehouse_id
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__warehouse_id
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_search
+msgid "Warehouse"
+msgstr "Kho"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+#: model:ir.actions.client,name:stock_warehouse_3d.action_warehouse_3d_designer
+msgid "Warehouse Layout Setup"
+msgstr "Thiết lập sơ đồ kho"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Where is my product?"
+msgstr "Sản phẩm của tôi đang nằm ở đâu?"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__width
+msgid "Width (m)"
+msgstr "Chiều rộng (m)"
+
+#. module: stock_warehouse_3d
+#: model:ir.model.constraint,message:stock_warehouse_3d.constraint_warehouse_3d_zone_size_positive
+msgid "Width and depth must be positive."
+msgstr "Chiều rộng và chiều sâu phải lớn hơn 0."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__pos_x
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__pos_x
+msgid "X (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__pos_y
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__pos_y
+msgid "Y (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Your changes to the layout have not been saved. Discard them?"
+msgstr "Các thay đổi trên sơ đồ chưa được lưu. Bạn muốn bỏ chúng?"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Zone"
+msgstr "Khu"
+
+#. module: stock_warehouse_3d
+#: model:ir.ui.menu,name:stock_warehouse_3d.menu_warehouse_3d_zone
+msgid "Zones"
+msgstr "Khu"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Zones %(a)s and %(b)s overlap."
+msgstr "Khu %(a)s và %(b)s chồng lên nhau."
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Zoom in"
+msgstr "Phóng to"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Zoom out"
+msgstr "Thu nhỏ"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "cells"
+msgstr "vị trí"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "doors"
+msgstr "cửa"
+
+#. module: stock_warehouse_3d
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_form
+msgid "e.g. A01"
+msgstr "VD: A01"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "racks"
+msgstr "kệ"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "zones"
+msgstr "khu"

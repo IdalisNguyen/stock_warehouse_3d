@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_wh3d_zone_user,wh3d.zone.user,model_warehouse_3d_zone,stock.group_stock_user,1,0,0,0
+access_wh3d_zone_manager,wh3d.zone.manager,model_warehouse_3d_zone,stock.group_stock_manager,1,1,1,1
+access_wh3d_rack_user,wh3d.rack.user,model_warehouse_3d_rack,stock.group_stock_user,1,0,0,0
+access_wh3d_rack_manager,wh3d.rack.manager,model_warehouse_3d_rack,stock.group_stock_manager,1,1,1,1

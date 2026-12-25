@@ -1,0 +1,209 @@
+$wh3d-primary: #1d45d6;
+$wh3d-status: (
+    normal: #4a6fb5,
+    soon: #f0a92e,
+    critical: #e8622a,
+    expired: #b3122f,
+    empty: #c9d1de,
+);
+
+.o_wh3d {
+    background: var(--body-bg, #{$o-webclient-background-color});
+    overflow: hidden;
+
+    .min-w-0 { min-width: 0; }
+
+    .o_wh3d_header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: .75rem;
+        padding: .75rem 1.25rem;
+        background: $o-view-background-color;
+        border-bottom: 1px solid $border-color;
+    }
+    .o_wh3d_logo {
+        display: grid;
+        place-items: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        background: $wh3d-primary;
+        color: #fff;
+        font-size: 1.2rem;
+    }
+    .o_wh3d_card {
+        background: $o-view-background-color;
+        border: 1px solid $border-color;
+        border-radius: 14px;
+    }
+    .o_wh3d_body {
+        flex: 1 1 0;
+        min-height: 0;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 380px;
+        gap: 1.25rem;
+        padding: 1.25rem;
+    }
+    .o_wh3d_main {
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+        overflow: hidden;
+    }
+    .o_wh3d_side {
+        display: flex;
+        flex-direction: column;
+        gap: 1.25rem;
+        min-height: 0;
+        overflow-y: auto;
+
+        > * { flex-shrink: 0; }
+    }
+    .o_wh3d_toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: .75rem;
+        padding: .75rem 1rem;
+        border-bottom: 1px solid $border-color;
+    }
+    .o_wh3d_viewport {
+        position: relative;
+        flex: 1 1 0;
+        min-height: 320px;
+    }
+
+    // Controls
+    .o_wh3d_btn, .o_wh3d_chip {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid $border-color;
+        background: $o-view-background-color;
+        color: $o-main-text-color;
+        font-weight: 600;
+
+        &:hover:not(:disabled) { background: rgba($wh3d-primary, .07); }
+        &:disabled { opacity: .5; }
+    }
+    .o_wh3d_btn {
+        min-width: 40px;
+        min-height: 40px;
+        padding: 0 .85rem;
+        border-radius: 10px;
+
+        &.active { border-color: $wh3d-primary; background: rgba($wh3d-primary, .12); color: $wh3d-primary; }
+    }
+    .o_wh3d_btn_outline { border-color: rgba($wh3d-primary, .5); color: $wh3d-primary; }
+    .o_wh3d_btn_primary {
+        border-color: $wh3d-primary;
+        background: $wh3d-primary;
+        color: #fff;
+
+        &:hover:not(:disabled) { background: darken($wh3d-primary, 7%); }
+    }
+    .o_wh3d_btn_danger { color: map-get($wh3d-status, expired); }
+    .o_wh3d_chip {
+        max-width: 100%;
+        padding: .3rem .8rem;
+        border-radius: 99px;
+        font-size: .85rem;
+    }
+    .o_wh3d_chip_primary {
+        border-color: rgba($wh3d-primary, .5);
+        color: $wh3d-primary;
+
+        &.active { background: $wh3d-primary; color: #fff; }
+    }
+    .o_wh3d_tabs {
+        display: inline-flex;
+        padding: 4px;
+        border-radius: 11px;
+        background: rgba(120, 130, 150, .15);
+
+        button {
+            padding: .4rem .8rem;
+            border: 0;
+            border-radius: 8px;
+            background: transparent;
+            color: inherit;
+            font-weight: 600;
+            white-space: nowrap;
+
+            &.active { background: $o-view-background-color; box-shadow: 0 1px 3px rgba(0, 0, 0, .15); }
+        }
+    }
+    button:focus-visible { outline: 2px solid $wh3d-primary; outline-offset: 1px; }
+    .o_wh3d_search {
+        position: relative;
+
+        .fa { position: absolute; left: .9rem; top: 50%; transform: translateY(-50%); opacity: .6; }
+        input { min-height: 44px; padding: .5rem .75rem .5rem 2.4rem; border: 1px solid $border-color; border-radius: 10px; }
+    }
+
+    // Stock lines
+    .o_wh3d_lines { display: flex; flex-direction: column; gap: .5rem; max-height: 480px; overflow-y: auto; }
+    .o_wh3d_line {
+        display: flex;
+        align-items: center;
+        gap: .75rem;
+        flex-shrink: 0;
+        width: 100%;
+        padding: .55rem .75rem;
+        border: 1px solid $border-color;
+        border-radius: 10px;
+        background: transparent;
+        color: inherit;
+        text-align: start;
+
+        &:hover, &.active { border-color: $wh3d-primary; background: rgba($wh3d-primary, .05); }
+    }
+    .o_wh3d_dot { display: inline-block; flex: 0 0 auto; width: 11px; height: 11px; border-radius: 3px; }
+    .o_wh3d_badge {
+        flex: 0 0 auto;
+        padding: .15rem .6rem;
+        border-radius: 99px;
+        font-size: .78rem;
+        font-weight: 700;
+        white-space: nowrap;
+    }
+    @each $status, $color in $wh3d-status {
+        .o_wh3d_bg_#{$status} { background: $color; }
+        .o_wh3d_badge_#{$status} { background: rgba($color, .18); color: mix($color, $o-main-text-color, 60%); }
+    }
+    .o_wh3d_content { padding: .75rem 0; border-bottom: 1px solid $border-color; }
+
+    // Overlays; the 3D scene is always light, whatever the theme
+    .o_wh3d_labels { position: absolute; top: 0; left: 0; pointer-events: none; }
+    .o_wh3d_rack_label, .o_wh3d_tooltip {
+        padding: .1rem .5rem;
+        border-radius: 5px;
+        background: #141b2b;
+        color: #fff;
+        font-size: .75rem;
+        font-weight: 700;
+        white-space: nowrap;
+    }
+    .o_wh3d_tooltip { position: absolute; top: 0; left: 0; z-index: 3; pointer-events: none; }
+    .o_wh3d_hint, .o_wh3d_legend {
+        position: absolute;
+        z-index: 2;
+        padding: .45rem .8rem;
+        border-radius: 9px;
+        background: #fff;
+        color: #2b3345;
+        font-size: .82rem;
+    }
+    .o_wh3d_hint { top: .9rem; right: .9rem; pointer-events: none; }
+    .o_wh3d_hint_btn { border: 0; font-weight: 600; pointer-events: auto; }
+    .o_wh3d_legend { left: .9rem; bottom: .9rem; display: flex; flex-wrap: wrap; gap: .3rem .9rem; pointer-events: none; .o_wh3d_dot { margin-inline-end: .35rem; } }
+
+    @include media-breakpoint-down(lg) {
+        overflow-y: auto;
+
+        .o_wh3d_body { flex: none; grid-template-columns: minmax(0, 1fr); padding: .75rem; }
+        .o_wh3d_viewport { flex: none; height: 60vh; }
+        .o_wh3d_side { overflow: visible; }
+    }
+}

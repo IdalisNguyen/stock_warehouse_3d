@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="stock_warehouse_3d.NumberField">
+        <label class="o_wh3d_field">
+            <span t-esc="label"/>
+            <input type="number" class="form-control" t-att-min="min" t-att-max="max || 1000" t-att-step="step || 0.25"
+                   t-att-value="record[field]"
+                   t-on-change="(ev) => this.setNumber(record, field, ev, min, max || 1000)"/>
+        </label>
+    </t>
+
+    <t t-name="stock_warehouse_3d.LayoutDesigner">
+        <div class="o_wh3d o_wh3d_designer o_action d-flex flex-column h-100">
+            <div class="o_wh3d_header">
+                <div class="o_wh3d_logo"><i class="fa fa-th-large"/></div>
+                <div class="me-auto">
+                    <h1 class="h3 m-0">Warehouse Layout Setup</h1>
+                    <div class="small text-muted">Draw the floor, split it into zones, place the racks and choose the cell codes</div>
+                </div>
+                <select t-if="state.warehouses.length > 1" class="form-select w-auto" aria-label="Warehouse"
+                        t-on-change="onWarehouseChange">
+                    <option t-foreach="state.warehouses" t-as="warehouse" t-key="warehouse.id"
+                            t-att-value="warehouse.id" t-att-selected="warehouse.id === state.warehouseId"
+                            t-esc="warehouse.name"/>
+                </select>
+                <div class="o_wh3d_counts">
+                    <t t-set="totals" t-value="counts"/>
+                    <span><b t-esc="totals.zones"/> zones</span>
+                    <span><b t-esc="totals.racks"/> racks</span>
+                    <span><b t-esc="totals.cells"/> cells</span>
+                    <span><b t-esc="totals.doors"/> doors</span>
+                </div>
+                <button type="button" class="o_wh3d_btn o_wh3d_btn_outline" t-on-click="openMap">
+                    <i class="fa fa-cube me-2"/>View 3D Map
+                </button>
+                <button t-if="state.canEdit" type="button" class="o_wh3d_btn o_wh3d_btn_primary" t-on-click="save"
+                        t-att-disabled="state.saving or !state.dirty">
+                    <i class="fa fa-check me-2"/>Save &amp; Create Cells
+                </button>
+            </div>
+
+            <div class="o_wh3d_body">
+                <div class="o_wh3d_card o_wh3d_main">
+                    <div class="o_wh3d_toolbar">
+                        <button t-foreach="tools" t-as="tool" t-key="tool.id" type="button" class="o_wh3d_btn"
+                                t-att-class="{active: state.tool === tool.id}" t-att-aria-pressed="state.tool === tool.id"
+                                t-on-click="() => this.toggleTool(tool.id)">
+                            <i t-attf-class="fa {{tool.icon}} me-2"/><t t-esc="tool.label"/>
+                        </button>
+                        <div class="o_wh3d_tabs">
+                            <button type="button" t-att-class="{active: state.mode === '2d'}"
+                                    t-on-click="() => this.setMode('2d')">2D Floor Plan</button>
+                            <button type="button" t-att-class="{active: state.mode === '3d'}"
+                                    t-on-click="() => this.setMode('3d')">3D Preview</button>
+                        </div>
+                        <div t-if="state.mode === '2d'" class="d-flex align-items-center gap-2">
+                            <button type="button" class="o_wh3d_btn" title="Zoom out" aria-label="Zoom out"
+                                    t-on-click="() => this.changeZoom(0.8)"><i class="fa fa-minus"/></button>
+                            <button type="button" class="o_wh3d_zoom" title="Fit to screen" t-on-click="fitZoom">
+                                <t t-esc="Math.round(state.zoom * 100)"/>%
+                            </button>
+                            <button type="button" class="o_wh3d_btn" title="Zoom in" aria-label="Zoom in"
+                                    t-on-click="() => this.changeZoom(1.25)"><i class="fa fa-plus"/></button>
+                        </div>
+                    </div>
+
+                    <div class="o_wh3d_viewport">
+                        <WarehouseCanvas t-if="state.mode === '3d'" data="state.preview"/>
+                        <t t-else="">
+                            <div t-ref="scroll" class="o_wh3d_plan">
+                                <t t-set="size" t-value="svgSize"/>
+                                <svg t-ref="svg" xmlns="http://www.w3.org/2000/svg"
+                                     t-att-width="size.width" t-att-height="size.height" t-att-viewBox="size.viewBox"
+                                     t-att-class="{o_drawing: state.tool}"
+                                     t-on-pointerdown="onPointerDown" t-on-pointermove="onPointerMove"
+                                     t-on-pointerup="onPointerUp" t-on-pointercancel="cancelDrag">
+                                    <defs>
+                                        <pattern id="o_wh3d_grid" width="2" height="2" patternUnits="userSpaceOnUse">
+                                            <path d="M.5 0V2M1 0V2M1.5 0V2M0 .5H2M0 1H2M0 1.5H2" class="o_minor"/>
+                                            <path d="M0 0V2M0 0H2" class="o_major"/>
+                                        </pattern>
+                                    </defs>
+                                    <rect class="o_floor" x="0" y="0" t-att-width="state.floor.width" t-att-height="state.floor.depth"/>
+                                    <rect class="o_grid" fill="url(#o_wh3d_grid)" x="0" y="0" t-att-width="state.floor.width" t-att-height="state.floor.depth"/>
+
+                                    <g t-foreach="state.zones" t-as="zone" t-key="zone.key" t-att-data-key="zone.key"
+                                       t-attf-class="o_zone o_zone_{{zone.zone_type}} {{state.selected === zone.key ? 'o_selected' : ''}}">
+                                        <rect t-att-x="zone.pos_x" t-att-y="zone.pos_y" t-att-width="zone.width"
+                                              t-att-height="zone.depth" rx="0.08"/>
+                                        <text t-if="zone.zone_type === 'door'" text-anchor="middle" font-size="0.32"
+                                              t-att-x="zone.pos_x + zone.width / 2" t-att-y="zone.pos_y + zone.depth / 2 + 0.11"
+                                              t-esc="zone.name"/>
+                                        <line t-elif="zone.zone_type === 'lane'"
+                                              t-att-x1="zone.width >= zone.depth ? zone.pos_x : zone.pos_x + zone.width / 2"
+                                              t-att-x2="zone.width >= zone.depth ? zone.pos_x + zone.width : zone.pos_x + zone.width / 2"
+                                              t-att-y1="zone.width >= zone.depth ? zone.pos_y + zone.depth / 2 : zone.pos_y"
+                                              t-att-y2="zone.width >= zone.depth ? zone.pos_y + zone.depth / 2 : zone.pos_y + zone.depth"/>
+                                        <t t-else="">
+                                            <text font-size="0.42" font-weight="700" t-att-x="zone.pos_x + 0.25" t-att-y="zone.pos_y + 0.55"
+                                                  t-esc="zoneLabel(zone)"/>
+                                            <text font-size="0.3" t-att-x="zone.pos_x + 0.25" t-att-y="zone.pos_y + 0.95"
+                                                  t-esc="zoneInfo(zone)"/>
+                                        </t>
+                                        <rect t-if="state.selected === zone.key" data-resize="1" class="o_handle"
+                                              t-att-x="zone.pos_x + zone.width - 7 / scale" t-att-y="zone.pos_y + zone.depth - 7 / scale"
+                                              t-att-width="14 / scale" t-att-height="14 / scale"/>
+                                    </g>
+
+                                    <g t-foreach="state.racks" t-as="rack" t-key="rack.key" t-att-data-key="rack.key"
+                                       t-attf-class="o_rack {{state.selected === rack.key ? 'o_selected' : ''}}">
+                                        <t t-set="shape" t-value="rackShape(rack)"/>
+                                        <rect t-att-x="shape.x" t-att-y="shape.y" t-att-width="shape.w" t-att-height="shape.d"/>
+                                        <line t-foreach="shape.separators" t-as="separator" t-key="separator_index"
+                                              t-att-x1="separator.x1" t-att-x2="separator.x2"
+                                              t-att-y1="separator.y1" t-att-y2="separator.y2"/>
+                                        <rect class="o_tag" rx="0.08" height="0.56" t-att-width="rack.name.length * 0.26 + 0.24"
+                                              t-att-x="shape.cx - rack.name.length * 0.13 - 0.12" t-att-y="shape.cy - 0.28"/>
+                                        <text text-anchor="middle" font-size="0.4" font-weight="700"
+                                              t-att-x="shape.cx" t-att-y="shape.cy + 0.14" t-esc="rack.name"/>
+                                    </g>
+
+                                    <rect t-if="state.draft" class="o_draft" t-att-x="state.draft.x" t-att-y="state.draft.y"
+                                          t-att-width="state.draft.w" t-att-height="state.draft.d"/>
+                                </svg>
+                            </div>
+                            <div t-if="state.tool" class="o_wh3d_hint">Drag on the floor to draw, or click for a default size · Esc to cancel</div>
+                            <div t-elif="!state.zones.length and !state.racks.length" class="o_wh3d_card o_wh3d_start">
+                                <h2 class="h5">The floor is empty</h2>
+                                <p class="text-muted">Draw your own zones and racks, or start from a sample layout and adapt it.</p>
+                                <button type="button" class="o_wh3d_btn o_wh3d_btn_primary" t-on-click="applyTemplate">Use the sample layout</button>
+                            </div>
+                        </t>
+                    </div>
+                </div>
+
+                <div class="o_wh3d_side">
+                    <div t-if="!state.multiLocations" class="alert alert-warning m-0" role="alert">
+                        Storage Locations is disabled. Enable it in the Inventory settings to be able to put stock in the cells.
+                    </div>
+
+                    <t t-set="rack" t-value="selectedRack"/>
+                    <t t-set="zone" t-value="selectedZone"/>
+                    <div t-if="rack" class="o_wh3d_card o_wh3d_props p-3" t-key="rack.key">
+                        <div class="d-flex mb-2">
+                            <h2 class="h5 m-0 me-auto">Rack</h2>
+                            <button type="button" class="btn-close" aria-label="Close" t-on-click="() => this.select(null)"/>
+                        </div>
+                        <div class="o_wh3d_fields">
+                            <label class="o_wh3d_field">
+                                <span>Rack code</span>
+                                <input type="text" class="form-control" t-att-value="rack.name"
+                                       t-on-input="(ev) => this.setField(rack, 'name', ev.target.value.trim())"/>
+                            </label>
+                            <label class="o_wh3d_field">
+                                <span>Rotation</span>
+                                <select class="form-select" t-on-change="(ev) => this.setField(rack, 'rotation', ev.target.value)">
+                                    <option t-foreach="['0', '90', '180', '270']" t-as="angle" t-key="angle"
+                                            t-att-value="angle" t-att-selected="rack.rotation === angle"><t t-esc="angle"/>°</option>
+                                </select>
+                            </label>
+                            <t t-set="record" t-value="rack"/>
+                            <t t-call="stock_warehouse_3d.NumberField">
+                                <t t-set="label">Levels</t><t t-set="field" t-value="'levels'"/>
+                                <t t-set="min" t-value="1"/><t t-set="max" t-value="maxLevels"/><t t-set="step" t-value="1"/>
+                            </t>
+                            <t t-call="stock_warehouse_3d.NumberField">
+                                <t t-set="label">Bays</t><t t-set="field" t-value="'bays'"/>
+                                <t t-set="min" t-value="1"/><t t-set="max" t-value="maxBays"/><t t-set="step" t-value="1"/>
+                            </t>
+                            <t t-call="stock_warehouse_3d.NumberField">
+                                <t t-set="label">Cell width (m)</t><t t-set="field" t-value="'cell_width'"/>
+                                <t t-set="min" t-value="0.1"/><t t-set="step" t-value="0.1"/>
+                            </t>
+                            <t t-call="stock_warehouse_3d.NumberField">
+                                <t t-set="label">Cell depth (m)</t><t t-set="field" t-value="'cell_depth'"/>
+                                <t t-set="min" t-value="0.1"/><t t-set="step" t-value="0.1"/>
+                            </t>
+                            <t t-call="stock_warehouse_3d.NumberField">
+                                <t t-set="label">Cell height (m)</t><t t-set="field" t-value="'cell_height'"/>
+                                <t t-set="min" t-value="0.1"/><t t-set="step" t-value="0.1"/>
+                            </t>
+                            <span/>
+                            <t t-call="stock_warehouse_3d.NumberField">
+                                <t t-set="label">X (m)</t><t t-set="field" t-value="'pos_x'"/><t t-set="min" t-value="-1000"/>
+                            </t>
+                            <t t-call="stock_warehouse_3d.NumberField">
+                                <t t-set="label">Y (m)</t><t t-set="field" t-value="'pos_y'"/><t t-set="min" t-value="-1000"/>
+                            </t>
+                        </div>
+                        <div class="d-flex gap-2 mt-3">
+                            <button type="button" class="o_wh3d_btn flex-grow-1" t-on-click="() => this.duplicateRack(rack)">
+                                <i class="fa fa-clone me-2"/>Duplicate
+                            </button>
+                            <button type="button" class="o_wh3d_btn o_wh3d_btn_danger flex-grow-1" t-on-click="removeSelected">
+                                <i class="fa fa-trash me-2"/>Delete
+                            </button>
+                        </div>
+                    </div>
+
+                    <div t-elif="zone" class="o_wh3d_card o_wh3d_props p-3" t-key="zone.key">
+                        <div class="d-flex mb-2">
+                            <h2 class="h5 m-0 me-auto">Zone</h2>
+                            <button type="button" class="btn-close" aria-label="Close" t-on-click="() => this.select(null)"/>
+                        </div>
+                        <div class="o_wh3d_fields">
+                            <label class="o_wh3d_field">
+                                <span>Code</span>
+                                <input type="text" class="form-control" t-att-value="zone.code || ''"
+                                       t-on-input="(ev) => this.setField(zone, 'code', ev.target.value.trim())"/>
+                            </label>
+                            <label class="o_wh3d_field">
+                                <span>Type</span>
+                                <select class="form-select" t-on-change="(ev) => this.setField(zone, 'zone_type', ev.target.value)">
+                                    <option t-foreach="zoneTypes" t-as="type" t-key="type.id" t-att-value="type.id"
+                                            t-att-selected="zone.zone_type === type.id" t-esc="type.label"/>
+                                </select>
+                            </label>
+                            <label class="o_wh3d_field o_wide">
+                                <span>Name</span>
+                                <input type="text" class="form-control" t-att-value="zone.name"
+                                       t-on-input="(ev) => this.setField(zone, 'name', ev.target.value)"/>
+                            </label>
+                            <t t-set="record" t-value="zone"/>
+                            <t t-call="stock_warehouse_3d.NumberField">
+                                <t t-set="label">Width (m)</t><t t-set="field" t-value="'width'"/><t t-set="min" t-value="0.25"/>
+                            </t>
+                            <t t-call="stock_warehouse_3d.NumberField">
+                                <t t-set="label">Depth (m)</t><t t-set="field" t-value="'depth'"/><t t-set="min" t-value="0.25"/>
+                            </t>
+                            <t t-call="stock_warehouse_3d.NumberField">
+                                <t t-set="label">X (m)</t><t t-set="field" t-value="'pos_x'"/><t t-set="min" t-value="-1000"/>
+                            </t>
+                            <t t-call="stock_warehouse_3d.NumberField">
+                                <t t-set="label">Y (m)</t><t t-set="field" t-value="'pos_y'"/><t t-set="min" t-value="-1000"/>
+                            </t>
+                            <div t-if="!['lane', 'door'].includes(zone.zone_type)" class="o_wh3d_field o_wide">
+                                <span>Stock location (for goods on the floor)</span>
+                                <div class="form-control">
+                                    <RecordSelector resModel="'stock.location'" resId="zone.location_id"
+                                                    domain="[['warehouse_id', '=', state.warehouseId], ['usage', 'in', ['internal', 'transit']], ['rack_3d_id', '=', false]]"
+                                                    update="(id) => this.setField(zone, 'location_id', id)"/>
+                                </div>
+                            </div>
+                        </div>
+                        <button type="button" class="o_wh3d_btn o_wh3d_btn_danger w-100 mt-3" t-on-click="removeSelected">
+                            <i class="fa fa-trash me-2"/>Delete
+                        </button>
+                    </div>
+
+                    <div t-else="" class="o_wh3d_card o_wh3d_props p-3" t-key="'floor'">
+                        <h2 class="h5">Floor and cell codes</h2>
+                        <div class="o_wh3d_fields">
+                            <t t-set="record" t-value="state.floor"/>
+                            <t t-call="stock_warehouse_3d.NumberField">
+                                <t t-set="label">Floor width (m)</t><t t-set="field" t-value="'width'"/><t t-set="min" t-value="1"/>
+                            </t>
+                            <t t-call="stock_warehouse_3d.NumberField">
+                                <t t-set="label">Floor depth (m)</t><t t-set="field" t-value="'depth'"/><t t-set="min" t-value="1"/>
+                            </t>
+                            <label class="o_wh3d_field o_wide">
+                                <span>Cell code format</span>
+                                <select class="form-select" t-on-change="(ev) => this.setField(state, 'codeFormat', ev.target.value)">
+                                    <option t-foreach="codeFormats" t-as="format" t-key="format.id" t-att-value="format.id"
+                                            t-att-selected="state.codeFormat === format.id" t-esc="format.label"/>
+                                </select>
+                            </label>
+                        </div>
+                        <p class="small text-muted mt-2 mb-0">Level 2, bay 3: <b t-esc="firstCellCode"/></p>
+                    </div>
+
+                    <div class="o_wh3d_card p-3">
+                        <h2 class="h5">Objects on the floor</h2>
+                        <p class="small text-muted">Select a zone, rack or door on the plan or in this list to edit it. Drag to move, it snaps to the grid.</p>
+                        <div class="o_wh3d_lines">
+                            <button t-foreach="tree" t-as="row" t-key="row.key" type="button" class="o_wh3d_line"
+                                    t-att-class="{active: state.selected === row.key, o_nested: row.nested}"
+                                    t-on-click="() => this.select(row.key)">
+                                <span t-attf-class="o_wh3d_dot o_type_{{row.type}}"/>
+                                <span class="flex-grow-1 min-w-0 fw-bold text-truncate" t-esc="row.label"/>
+                                <span class="small text-muted text-nowrap" t-esc="row.info"/>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="o_wh3d_card p-3">
+                        <h2 class="h5"><i class="fa fa-exclamation-triangle me-2"/>Layout Check</h2>
+                        <t t-set="problems" t-value="checks"/>
+                        <div t-if="!problems.length" class="o_wh3d_check o_ok">No overlapping racks, aisles are wide enough and every rack is inside a zone.</div>
+                        <div class="o_wh3d_lines">
+                            <button t-foreach="problems.slice(0, 50)" t-as="problem" t-key="problem.id" type="button"
+                                    t-attf-class="o_wh3d_check o_{{problem.level}}" t-on-click="() => this.select(problem.key)"
+                                    t-esc="problem.message"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>

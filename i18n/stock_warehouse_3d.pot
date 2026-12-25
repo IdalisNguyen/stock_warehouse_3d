@@ -1,0 +1,1239 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* stock_warehouse_3d
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 02:42+0000\n"
+"PO-Revision-Date: 2026-12-25 02:42+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "%(levels)s levels × %(bays)s bays"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "%(type)s · %(count)s racks"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-python
+#: code:addons/stock_warehouse_3d/models/stock_location.py:0
+msgid "%s and its 3D rack must belong to the same warehouse."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "%s days left"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "%s days overdue"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "%s is partly outside the floor."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "%s stock lines are not in any cell of the map."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "1 day left"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "1 day overdue"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_rack__rotation__180
+msgid "180°"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_rack__rotation__270
+msgid "270°"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "2D Floor Plan"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.ui.menu,name:stock_warehouse_3d.menu_warehouse_3d_config
+#: model:ir.ui.menu,name:stock_warehouse_3d.menu_warehouse_3d_map
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_location_form_3d
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_form_3d
+msgid "3D Map"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "3D Preview"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_location__rack_3d_id
+msgid "3D Rack"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.actions.act_window,name:stock_warehouse_3d.action_warehouse_3d_rack
+msgid "3D Racks"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "3D View"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+#: model:ir.actions.client,name:stock_warehouse_3d.action_warehouse_3d_map
+msgid "3D Warehouse Map"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model,name:stock_warehouse_3d.model_warehouse_3d_rack
+msgid "3D Warehouse Rack"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model,name:stock_warehouse_3d.model_warehouse_3d_zone
+msgid "3D Warehouse Zone"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.actions.act_window,name:stock_warehouse_3d.action_warehouse_3d_zone
+msgid "3D Zones"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "3D display is not available in this browser (WebGL is disabled)."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_rack__rotation__90
+msgid "90°"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "A rack has no code."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.constraint,message:stock_warehouse_3d.constraint_warehouse_3d_rack_dimensions_range
+msgid ""
+"A rack needs 1 to 200 bays, 1 to 50 levels and positive cell dimensions."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "A zone has no name."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Add Door"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Add Rack"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Add Zone"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "All (%s)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.constraint,message:stock_warehouse_3d.constraint_stock_location_rack_3d_position_uniq
+msgid "Another location already uses this level and bay of the rack."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Ask an inventory administrator to set it up."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_rack__pos_y
+msgid "Back edge of the rack footprint, from the back edge of the warehouse."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__bays
+msgid "Bays"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_warehouse__cell_code_format
+msgid "Cell Code Format"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__cell_count
+msgid "Cell Count"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__cell_depth
+msgid "Cell Depth (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__cell_height
+msgid "Cell Height (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__cell_width
+msgid "Cell Width (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Cell code format"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Cell depth (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Cell height (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Cell width (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__cell_ids
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_form
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_list
+msgid "Cells"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__cells_in_sync
+msgid "Cells In Sync"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-python
+#: code:addons/stock_warehouse_3d/models/warehouse_3d_rack.py:0
+msgid "Cells of %s"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_stock_warehouse__cell_code_format
+msgid "Changing it renames the generated cells, except those renamed by hand."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Clear highlight"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Close"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_warehouse__expiry_soon_days
+msgid "Close Expiration (days)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__code
+msgid "Code"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_zone__zone_type__cold
+msgid "Cold Storage"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__company_id
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__company_id
+msgid "Company"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__create_uid
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__create_date
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Delete"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__depth
+msgid "Depth (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_rack__rotation
+msgid "Direction in which the bays are numbered, seen from above."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Discard changes"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__display_name
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_zone__pos_y
+msgid "Distance from the back edge of the warehouse."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_zone__pos_x
+msgid "Distance from the left edge of the warehouse."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_zone__zone_type__door
+msgid "Dock Door"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Door %s"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Drag on the floor to draw, or click for a default size · Esc to cancel"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Drag to rotate · click a cell for details"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid ""
+"Draw the floor, split it into zones, place the racks and choose the cell "
+"codes"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Draw the zones and racks to see your stock in 3D."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid ""
+"Draw your own zones and racks, or start from a sample layout and adapt it."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Drinks & Canned Food"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Dry Goods"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Duplicate"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Empty"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Empty cell"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Expiration Warnings"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Expired"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Expired (%s)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Expires today"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Expiring (%s)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Expiring soon"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Expiring very soon"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Fit to screen"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_zone__zone_type__floor
+msgid "Floor Area"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_warehouse__floor_depth
+msgid "Floor Depth (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_warehouse__floor_width
+msgid "Floor Width (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Floor and cell codes"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Floor depth (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Floor width (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "From Above"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Front"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_form
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_list
+msgid "Generate Cells"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Highlight on map"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__id
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__id
+msgid "ID"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_zone__location_id
+msgid ""
+"If set, stock stored directly in this location is shown when clicking the "
+"zone."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "In stock"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model,name:stock_warehouse_3d.model_stock_location
+msgid "Inventory Locations"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Keep editing"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__write_uid
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__write_date
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Layout Check"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+#: model:ir.ui.menu,name:stock_warehouse_3d.menu_warehouse_3d_designer
+msgid "Layout Setup"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Layout saved, %s cell locations are ready."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_rack__pos_x
+msgid "Left edge of the rack footprint, from the left edge of the warehouse."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Level 2, bay 3:"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__levels
+msgid "Levels"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Look from higher"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Look from lower"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_stock_warehouse__expiry_critical_days
+msgid ""
+"Lots expiring within this number of days are shown in orange on the 3D map."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_stock_warehouse__expiry_soon_days
+msgid ""
+"Lots expiring within this number of days are shown in yellow on the 3D map."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__name
+msgid "Name"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Name, SKU, lot number or cell code..."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "New zone"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "No lot to report."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid ""
+"No overlapping racks, aisles are wide enough and every rack is inside a "
+"zone."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Nothing found in this warehouse's map."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_rack__bays
+msgid "Number of cells along the rack."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_rack__levels
+msgid "Number of shelves, counted from the floor."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Objects on the floor"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-python
+#: code:addons/stock_warehouse_3d/models/stock_warehouse.py:0
+msgid "Only inventory administrators can change the layout."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Overview"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_rack__location_id
+msgid ""
+"Parent location of the cells. Created under the warehouse stock location if "
+"left empty."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Picking - Packing"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_form
+msgid "Position"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_stock_location__bay_3d
+msgid "Position along the rack."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_zone__zone_type__quarantine
+msgid "Quarantine"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Rack"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-python
+#: code:addons/stock_warehouse_3d/models/warehouse_3d_rack.py:0
+msgid ""
+"Rack %(rack)s cannot be reduced or deleted, these cells still hold stock: "
+"%(cells)s"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Rack %s"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Rack %s is not entirely inside a zone."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Rack %s is partly outside the floor."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_location__bay_3d
+msgid "Rack Bay"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__name
+msgid "Rack Code"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_location__level_3d
+msgid "Rack Level"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__location_id
+msgid "Rack Location"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Rack code"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Rack code %s is used twice."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__stock_warehouse__cell_code_format__bay_level
+msgid "Rack-Bay-Level (A01-3-2)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__stock_warehouse__cell_code_format__level_bay
+msgid "Rack-Level-Bay (A01-2-3)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__stock_warehouse__cell_code_format__padded
+msgid "Rack-Level-Bay, two digits (A01-02-03)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.ui.menu,name:stock_warehouse_3d.menu_warehouse_3d_rack
+msgid "Racks"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Racks %(a)s and %(b)s overlap."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Receiving"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Receiving Door"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Refresh"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Reserved:"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Returns"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Rotate left"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Rotate right"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__rotation
+msgid "Rotation"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Save & Create Cells"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Search stock"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid ""
+"Select a zone, rack or door on the plan or in this list to edit it. Drag to "
+"move, it snaps to the grid."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_stock_location__level_3d
+msgid "Shelf number, counted from the floor."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Shipping"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Shipping Door"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_zone__code
+msgid "Short code, used as prefix for the racks drawn in the zone."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid "Side"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_form
+msgid "Size"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__location_id
+msgid "Stock Location"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Stock location (for goods on the floor)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_zone__zone_type__storage
+msgid "Storage"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid ""
+"Storage Locations is disabled. Enable it in the Inventory settings to be "
+"able to put stock in the cells."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid ""
+"The aisle between %(a)s and %(b)s is only %(gap)s m wide (minimum %(min)s "
+"m)."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_form
+msgid ""
+"The cells do not match the size of the rack. Click \"Generate Cells\" to create the missing\n"
+"                        ones; empty cells outside the rack will be archived."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.constraint,message:stock_warehouse_3d.constraint_stock_warehouse_expiry_days_order
+msgid ""
+"The close expiration threshold must be at least the very close one, and both"
+" must be positive."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_rack__company_id
+#: model:ir.model.fields,help:stock_warehouse_3d.field_warehouse_3d_zone__company_id
+msgid "The company is automatically set from your user preferences."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "The floor is empty"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.constraint,message:stock_warehouse_3d.constraint_stock_warehouse_floor_size_positive
+msgid "The floor size must be positive."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "The layout cannot be saved"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-python
+#: code:addons/stock_warehouse_3d/models/warehouse_3d_zone.py:0
+msgid "The location of %s must belong to its warehouse."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-python
+#: code:addons/stock_warehouse_3d/models/warehouse_3d_rack.py:0
+msgid "The location of rack %s must belong to its warehouse."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.constraint,message:stock_warehouse_3d.constraint_warehouse_3d_rack_name_warehouse_uniq
+msgid "The rack code must be unique per warehouse."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "This location is empty."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "This warehouse has no layout yet"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+msgid ""
+"Thresholds: expiring soon ≤ %(soon)s days, very soon ≤ %(critical)s days. "
+"Click a lot to locate it on the map."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Try:"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__zone_type
+msgid "Type"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Unsaved layout"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Use the sample layout"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_stock_warehouse__expiry_critical_days
+msgid "Very Close Expiration (days)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "View 3D Map"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "View stock details"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+#: model:ir.model.fields.selection,name:stock_warehouse_3d.selection__warehouse_3d_zone__zone_type__lane
+msgid "Walkway"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+#: model:ir.model,name:stock_warehouse_3d.model_stock_warehouse
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__warehouse_id
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__warehouse_id
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_search
+msgid "Warehouse"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.js:0
+#: model:ir.actions.client,name:stock_warehouse_3d.action_warehouse_3d_designer
+msgid "Warehouse Layout Setup"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Where is my product?"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__width
+msgid "Width (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.model.constraint,message:stock_warehouse_3d.constraint_warehouse_3d_zone_size_positive
+msgid "Width and depth must be positive."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__pos_x
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__pos_x
+msgid "X (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_rack__pos_y
+#: model:ir.model.fields,field_description:stock_warehouse_3d.field_warehouse_3d_zone__pos_y
+msgid "Y (m)"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Your changes to the layout have not been saved. Discard them?"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "Zone"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model:ir.ui.menu,name:stock_warehouse_3d.menu_warehouse_3d_zone
+msgid "Zones"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.js:0
+msgid "Zones %(a)s and %(b)s overlap."
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Zoom in"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/warehouse_map.xml:0
+msgid "Zoom out"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "cells"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "doors"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#: model_terms:ir.ui.view,arch_db:stock_warehouse_3d.view_warehouse_3d_rack_form
+msgid "e.g. A01"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "racks"
+msgstr ""
+
+#. module: stock_warehouse_3d
+#. odoo-javascript
+#: code:addons/stock_warehouse_3d/static/src/warehouse_3d/layout_designer.xml:0
+msgid "zones"
+msgstr ""

@@ -1,0 +1,97 @@
+.o_wh3d_designer {
+    .o_wh3d_counts {
+        display: flex;
+        gap: 1rem;
+        padding: .5rem .9rem;
+        border: 1px solid $border-color;
+        border-radius: 10px;
+    }
+    .o_wh3d_zoom { min-width: 52px; border: 0; background: transparent; color: inherit; }
+    .o_wh3d_plan {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        overflow: auto;
+        background: #e3e7ee;
+
+        svg { flex: none; margin: auto; touch-action: none; user-select: none; }
+    }
+    .o_wh3d_start {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 90%;
+        max-width: 400px;
+        padding: 1.5rem;
+        text-align: center;
+        transform: translate(-50%, -50%);
+    }
+
+    // Plan: always light, like the 3D scene. Stroke widths are in screen pixels.
+    svg {
+        * { vector-effect: non-scaling-stroke; }
+        text { fill: #2b3345; stroke: none; pointer-events: none; }
+
+        .o_floor { fill: #fafbfd; stroke: #4a5568; stroke-width: 2px; }
+        .o_grid { pointer-events: none; }
+        .o_minor { stroke: #e3e7ee; stroke-width: 1px; }
+        .o_major { stroke: #c3cad6; stroke-width: 1px; }
+
+        .o_zone, .o_rack { cursor: grab; &:active { cursor: grabbing; } }
+        .o_zone > rect { fill: rgba(#4a6fb5, .09); stroke: #8b94a5; stroke-width: 1.3px; }
+        .o_zone_cold > rect { fill: rgba(#4a9fe0, .22); stroke: #5aa3dc; }
+        .o_zone_quarantine > rect { fill: rgba(#e8622a, .12); stroke: #d1694a; stroke-dasharray: 5 3; }
+        .o_zone_floor > rect { fill: rgba(#fff, .7); stroke-dasharray: 5 3; }
+        .o_zone_lane {
+            > rect { fill: rgba(#f0c030, .12); stroke: none; }
+            line { stroke: #d9a21b; stroke-width: 3px; stroke-dasharray: 10 6; pointer-events: none; }
+        }
+        .o_zone_door {
+            > rect { fill: #1b2333; stroke: #1b2333; }
+            text { fill: #fff; }
+        }
+        .o_rack {
+            > rect { fill: #dbe3ee; stroke: #2b3345; stroke-width: 1.5px; }
+            line { stroke: #5a6579; stroke-width: 1px; pointer-events: none; }
+            .o_tag { fill: rgba(#fff, .9); stroke: none; }
+        }
+        .o_selected > rect:first-child { stroke: #1d45d6; stroke-width: 3px; }
+        .o_handle { fill: #fff !important; stroke: #1d45d6 !important; stroke-width: 2px; stroke-dasharray: none !important; cursor: nwse-resize; }
+        .o_draft { fill: rgba(#1d45d6, .15); stroke: #1d45d6; stroke-width: 2px; stroke-dasharray: 6 4; }
+
+        &.o_drawing { cursor: crosshair; .o_zone, .o_rack { cursor: crosshair; } }
+    }
+
+    // Side panel
+    .o_wh3d_fields { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem .75rem; }
+    .o_wh3d_field {
+        display: block;
+        margin: 0;
+        min-width: 0;
+
+        > span { display: block; margin-bottom: .15rem; font-size: .8rem; opacity: .75; }
+        .form-control, .form-select { padding: .4rem .6rem; border: 1px solid $border-color; border-radius: 8px; }
+        &.o_wide { grid-column: 1 / -1; }
+    }
+    .o_wh3d_line.o_nested { width: calc(100% - 1rem); margin-inline-start: 1rem; }
+    .o_wh3d_dot { background: #4a6fb5; }
+    .o_type_cold { background: #5aa3dc; }
+    .o_type_quarantine { background: #e8622a; }
+    .o_type_floor { background: #a9b2c1; }
+    .o_type_lane { background: #d9a21b; }
+    .o_type_door { background: #1b2333; }
+    .o_type_rack { background: #4a5568; }
+    .o_wh3d_check {
+        flex-shrink: 0;
+        width: 100%;
+        padding: .6rem .8rem;
+        border: 0;
+        border-radius: 9px;
+        color: inherit;
+        text-align: start;
+
+        &.o_ok { background: rgba(#2f8f5b, .15); }
+        &.o_warning { background: rgba(#f0a92e, .2); }
+        &.o_error { background: rgba(#b3122f, .15); }
+    }
+}
